@@ -6,11 +6,14 @@ The application is made using AI, credited in the app's "About" section (Gemini 
 Features:
 * it can play MIDI, AMR, MP3, WAV, AAC files, if the phone supports them, starting from any point with down to a second precision;
 * can read MIDIs almost infinitely long, because there is no size limit on those, unlike in regular apps;
-* a color scheme framework is implemented along with custom UI system;
+* a color scheme framework is implemented along with custom LCDUI-like UI system, which allows building many apps on top of it;
 * sorting, filtering, looping tracks in variety of ways;
 * quicker scrolling using */# keys or by entering entry number using dial keys;
 * karaoke mode with various screensavers and LRC subtitle file support (starting with ver. 1.1);
 * ID3 tag support (starting with ver. 1.1);
 * volume controls via menu or hardware keys (starting with ver. 1.1);
 * in-app help (starting with ver. 1.2);
-* touchscreen support (starting with ver. 1.2).
+* touchscreen support (starting with ver. 1.2);
+* a high-performance built-in file manager on top of the UI system (starting with ver. 1.2);
+* an alternative glassy UI with transparency effects and programmatically drawn icons (starting with ver. 1.3, see also https://github.com/STACORP/gradtest-vxp);
+* a "memory profiler" (starting with ver. 1.3).
